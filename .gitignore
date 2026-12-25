@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.cache/
+.env
+wan_models/
+checkpoints/
+logs/
+wandb/
+videos/
+prompts/vidprom_filtered_extended.txt

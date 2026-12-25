@@ -1,0 +1,7 @@
+Dropout Forcing adapts the training, inference and Wan model code from
+Self Forcing (https://github.com/guandeh17/Self-Forcing) and
+Wan2.1 (https://github.com/Wan-Video/Wan2.1) under Apache-2.0.
+The streaming window and RoPE implementation follows Self Gradient Forcing
+(https://github.com/zhuang2002/Self_Gradient_Forcing).
+The memory utilities are adapted from FramePack by lllyasviel
+(https://github.com/lllyasviel/FramePack) under Apache-2.0.
