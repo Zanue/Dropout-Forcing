@@ -5,11 +5,11 @@
 
 **ICLR 2027**
 
-Zanwei Zhou<sup>1,*</sup> · Yizhen Zhang<sup>2,*</sup> · Xijun Wang<sup>2</sup> · Xiaobo Shu<sup>2</sup> · Ziheng Chen<sup>2</sup><br>
+Zanwei Zhou<sup>1,&#42;</sup> · Yizhen Zhang<sup>2,&#42;</sup> · Xijun Wang<sup>2</sup> · Xiaobo Shu<sup>2</sup> · Ziheng Chen<sup>2</sup><br>
 Yuchi Xu<sup>2</sup> · Wenbo Su<sup>2</sup> · Wei Shen<sup>1,†</sup> · Bo Zheng<sup>2</sup>
 
 <sup>1</sup>Shanghai Jiao Tong University &nbsp; <sup>2</sup>Alibaba ATH, Happy Oyster<br>
-<sup>*</sup>Equal contribution &nbsp; <sup>†</sup>Corresponding author
+<sup>&#42;</sup>Equal contribution &nbsp; <sup>†</sup>Corresponding author
 
 [**Project page**](https://zanue.github.io/dropout-forcing/) · [**Paper**](asset/paper-dropout-forcing.pdf)
 
